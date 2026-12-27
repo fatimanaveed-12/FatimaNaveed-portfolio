@@ -334,3 +334,303 @@
             border-radius: 16px;
             text-align: center;
             font-size: 0.85rem;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            font-weight: 600;
+color: #fff;
+box-shadow: 0 0 20px rgba(0, 212, 255, 0.45);
+animation: counterSpin 22s linear infinite;
+transition: 0.3s;
+}
+.orbit-box:hover .skill-node {
+animation-play-state: paused;
+}
+.skill-node:hover {
+background: #00d4ff;
+color: #050811;
+box-shadow: 0 0 30px #00d4ff;
+}
+/* 5 Skill Positions around the Circle */
+.node-1 { top: -25px; left: 50%; transform: translateX(-50%); }
+.node-2 { top: 28%; right: -45px; }
+.node-3 { bottom: 12%; right: -15px; }
+.node-4 { bottom: 12%; left: -15px; }
+.node-5 { top: 28%; left: -45px; }
+@keyframes spinOrbit {
+0% { transform: rotate(0deg); }
+100% { transform: rotate(360deg); }
+}
+@keyframes counterSpin {
+0% { transform: rotate(0deg); }
+100% { transform: rotate(-360deg); }
+}
+/* My Work / Projects Section */
+.projects-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 30px;
+max-width: 1150px;
+margin: 0 auto;
+}
+.project-card {
+display: block;
+text-decoration: none;
+color: #fff;
+background: linear-gradient(160deg, #0b132b, #060a17);
+border: 1px solid rgba(0, 212, 255, 0.25);
+border-radius: 20px;
+padding: 32px;
+transition: all 0.4s ease;
+position: relative;
+overflow: hidden;
+transform-style: preserve-3d;
+}
+.project-card:hover {
+transform: translateY(-12px) rotateX(4deg);
+border-color: #00d4ff;
+box-shadow: 0 20px 45px rgba(0, 212, 255, 0.35);
+}
+.project-badge {
+display: inline-block;
+font-size: 0.78rem;
+padding: 5px 12px;
+border-radius: 20px;
+background: rgba(0, 212, 255, 0.15);
+color: #00d4ff;
+margin-bottom: 15px;
+}
+.project-card h3 {
+font-size: 1.45rem;
+margin-bottom: 12px;
+color: #fff;
+}
+.project-card p {
+font-size: 0.95rem;
+color: #94a3b8;
+line-height: 1.6;
+margin-bottom: 22px;
+}
+.visit-link {
+color: #00d4ff;
+font-weight: 600;
+font-size: 0.95rem;
+display: inline-flex;
+align-items: center;
+gap: 6px;
+}
+/* Experience Section */
+.timeline {
+max-width: 850px;
+margin: 0 auto;
+border-left: 3px solid #00d4ff;
+padding-left: 30px;
+display: flex;
+flex-direction: column;
+gap: 35px;
+}
+.exp-box {
+background: rgba(11, 19, 43, 0.85);
+border: 1px solid rgba(0, 212, 255, 0.3);
+border-radius: 18px;
+padding: 30px;
+position: relative;
+transition: 0.35s;
+}
+.exp-box:hover {
+transform: translateX(10px);
+box-shadow: 0 10px 35px rgba(0, 212, 255, 0.25);
+}
+.exp-box::before {
+content: '';
+position: absolute;
+left: -40px;
+top: 32px;
+width: 18px;
+height: 18px;
+border-radius: 50%;
+background: #00d4ff;
+box-shadow: 0 0 18px #00d4ff;
+}
+.exp-duration {
+color: #00d4ff;
+font-size: 0.9rem;
+font-weight: 600;
+margin-bottom: 6px;
+}
+.exp-box h3 {
+font-size: 1.4rem;
+margin-bottom: 5px;
+}
+.exp-company {
+color: #94a3b8;
+font-weight: 500;
+margin-bottom: 12px;
+}
+.exp-box p {
+color: #cbd5e1;
+font-size: 0.98rem;
+line-height: 1.65;
+}
+/* Footer */
+footer {
+text-align: center;
+padding: 30px;
+border-top: 1px solid rgba(0, 212, 255, 0.15);
+color: #64748b;
+font-size: 0.9rem;
+}
+/* Responsive */
+@media (max-width: 850px) {
+.hero {
+flex-direction: column;
+text-align: center;
+padding-top: 130px;
+}
+.hero-left h1 {
+font-size: 2.7rem;
+}
+.orbit-box {
+width: 300px;
+height: 300px;
+}
+.skill-node {
+width: 105px;
+font-size: 0.75rem;
+padding: 8px 6px;
+}
+.nav-links {
+display: none;
+}
+}
+
+
+Fatima.Dev
+• Home
+• About Me
+• Skills
+• My Work
+• Experience
+Welcome to My Digital Space
+Hi, I am 
+Fatima Naveed
+I specialize in 
+Explore My Work
+WordPress
+WooCommerce
+Web Design
+Plugins
+Themes
+Developer
+
+About Me
+Main ek passionate Web Developer aur WordPress Specialist hoon jo modern, fast aur user-friendly websites design aur develop karti hai. Meri koshish hoti hai ke har business aur brand ke liye aisi responsive website banayi jaye jo dekhne mein attractive ho aur performance mein behtareen ho. Custom theme styling se lekar complete e-commerce stores tak, main har project ko professional standards ke mutabiq mukammal karti hoon.
+My Skills
+
+
+Core
+Skills
+WordPress
+WooCommerce
+Web Design
+Theme Customization
+Plugin Development
+
+My Work
+Real Estate Website
+LandVantage (Vortexa)
+Modern property aur real estate platform jisme featured villas, rentals, aur consultation booking ka complete layout design kiya gaya hai.
+Visit Live Website →
+WooCommerce Store
+EastheticShop
+Complete e-commerce online store jisme men, women aur kids collections, cart system aur multi-language features shamil hain.
+Visit Live Website →
+Luxury Brand Site
+The Luxury Blueprint
+High-end aesthetic aur modern UI ke sath tayyar ki gayi custom WordPress website.
+Visit Live Website →
+
+Work Experience
+
+
+1 Year Experience
+WordPress Developer
+Freelance & Client Projects
+1 saal ke practical experience mein mukhtalif business websites, WooCommerce online stores, custom theme customization aur responsive web designs mukammal kiye.
+Internship
+WordPress Developer Intern
+GAOTek Inc.
+GAOTek company mein بطور WordPress Developer Intern kaam kiya, jahan live web pages manage karne, plugins configure karne aur website layouts ko optimize karne ka practical tajurba hasil kiya.
+© 2026 Fatima Naveed. All Rights Reserved.
+// Typing Effect in Hero Banner
+const words = ["WordPress Development", "WooCommerce Stores", "Theme Customization", "Plugin Development", "Modern Web Design"];
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+const typedElement = document.getElementById("typed");
+function typeEffect() {
+const currentWord = words[wordIndex];
+if (isDeleting) {
+typedElement.textContent = currentWord.substring(0, charIndex - 1);
+charIndex--;
+} else {
+typedElement.textContent = currentWord.substring(0, charIndex + 1);
+charIndex++;
+}
+let speed = isDeleting ? 50 : 100;
+if (!isDeleting && charIndex === currentWord.length) {
+speed = 1500;
+isDeleting = true;
+} else if (isDeleting && charIndex === 0) {
+isDeleting = false;
+wordIndex = (wordIndex + 1) % words.length;
+speed = 400;
+}
+setTimeout(typeEffect, speed);
+}
+typeEffect();
+// Scroll Reveal Animation for Sections
+function revealSections() {
+const reveals = document.querySelectorAll(".reveal");
+reveals.forEach((el) => {
+const windowHeight = window.innerHeight;
+const elementTop = el.getBoundingClientRect().top;
+if (elementTop < windowHeight - 100) {
+el.classList.add("active");
+}
+});
+}
+window.addEventListener("scroll", revealSections);
+revealSections();
